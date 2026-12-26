@@ -8,10 +8,10 @@
  ],
  "partMaterial": "PC",
  "madeFor": {
-  "loads": "source=d2glpmz2166136261;axis=z;parts=0e734,1,0 0wlaq,1,1 68mby,1,1 czyni,3,3 fqvky,1,0 g62v0,1,1 jui1l,1,1 qnuvs,1,1 xcl3s,1,1;0wlaq:contact=-25,25,-25,25 -25,25,-25,25 0,56,24.1,30.8;68mby:contact=-25,25,-19,19 -25,25,-19,19 0,56,0.5,55;czyni:contact=-25,25,-13.9,-13.9,19.7,-7.8,-7.8,23.7 -25,25,-21.7,-2.3,15.9,-15.9,2.3,21.7 0,56,25.2,25.2,25.2,29.8,29.8,29.8;g62v0:contact=-25,25,-20,20 -25,25,-20,20 0,56,12,18;jui1l:contact=-25,25,-17.4,17.4 -25,25,-17.4,15.5 0,56,55.4,56;qnuvs:contact=-25,25,-25,25 -25,25,-25,25 0,56,24,56;xcl3s:contact=-25,25,-20,20 -25,25,-20,20 0,56,56,56;qnuvs:material=PC;0wlaq:material=TPU;68mby:material=PBT;czyni:material=Nylon 66;holder.mass @ holder.mass:g1:30 @ holder.mass=30;68mby:layout=2070,0,0,0,27.8,50,50,56;making=iyvxux;weighed=1b79san,qhhciq;#=1q6zpyd",
+  "loads": "source=d421nmk2166136261;axis=z;parts=0wlaq,1,1 56l8h,1,0 68mby,1,1 7xpfm,1,0 avjv2,1,0 czyni,3,3 fqvky,1,0 g62v0,1,1 jui1l,1,1 kqswl,1,0 npji3,1,0 qnuvs,1,1 qtt36,1,0 qusya,1,0;0wlaq:contact=-25,25,-25,25 -25,25,-25,25 0,56,24.1,30.8;68mby:contact=-25,25,-19,19 -25,25,-19,19 0,56,0.5,55;czyni:contact=-25,25,-13.9,-13.9,19.7,-7.8,-7.8,23.7 -25,25,-21.7,-2.3,15.9,-15.9,2.3,21.7 0,56,25.2,25.2,25.2,29.8,29.8,29.8;g62v0:contact=-25,25,-20,20 -25,25,-20,20 0,56,12,18;jui1l:contact=-25,25,-21.3,21.3 -25,25,-21.3,21.3 0,56,56,56;qnuvs:contact=-25,25,-25,25 -25,25,-25,25 0,56,24,56;qnuvs:material=PC;0wlaq:material=TPU;68mby:material=PBT;czyni:material=Nylon 66;holder.mass @ holder.mass:g1:30 @ holder.mass=30;68mby:layout=2070,0,0,0,27.8,50,50,56;making=iyvxux;weighed=1b79san,qhhciq;#=5r5dbl",
   "touches": "0=1;0:qnuvs=1;0:0wlaq=1;0:68mby=0.29;0:czyni=1;1=1;1:qnuvs=1;1:0wlaq=1;1:68mby=1;1:czyni=1;2=1;2:qnuvs=1;2:0wlaq=1;2:68mby=1;2:czyni=1;3=1;3:68mby=1",
   "strength": "formed=",
-  "answer": "source=d14wkenx2166136261;axis=z;solid=4166886264;strength=4125308342;up=[0,0,1];asked=481285165;seconds=15"
+  "answer": "source=d421nmk2166136261;axis=z;solid=4166886264;strength=4125308342;up=[0,0,1];asked=481285165;seconds=15"
  },
  "partBox": [
   [-25,-25,0],

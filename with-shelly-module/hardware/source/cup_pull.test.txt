@@ -1,0 +1,53 @@
+{
+ "title": "Pull on the holder",
+ "format": "5.159",
+ "target": 3,
+ "body": "cup",
+ "inputs": [
+  "holder.mass"
+ ],
+ "partMaterial": "PC",
+ "madeFor": {
+  "loads": "source=d2glpmz2166136261;axis=z;parts=0e734,1,0 0wlaq,1,1 68mby,1,1 czyni,3,3 fqvky,1,0 g62v0,1,1 jui1l,1,1 qnuvs,1,1 xcl3s,1,1;0wlaq:contact=-25,25,-25,25 -25,25,-25,25 0,56,24.1,30.8;68mby:contact=-25,25,-19,19 -25,25,-19,19 0,56,0.5,55;czyni:contact=-25,25,-13.9,-13.9,19.7,-7.8,-7.8,23.7 -25,25,-21.7,-2.3,15.9,-15.9,2.3,21.7 0,56,25.2,25.2,25.2,29.8,29.8,29.8;g62v0:contact=-25,25,-20,20 -25,25,-20,20 0,56,12,18;jui1l:contact=-25,25,-17.4,17.4 -25,25,-17.4,15.5 0,56,55.4,56;qnuvs:contact=-25,25,-25,25 -25,25,-25,25 0,56,24,56;xcl3s:contact=-25,25,-20,20 -25,25,-20,20 0,56,56,56;qnuvs:material=PC;0wlaq:material=TPU;68mby:material=PBT;czyni:material=Nylon 66;holder.mass @ holder.mass:g1:30 @ holder.mass=30;68mby:layout=2070,0,0,0,27.8,50,50,56;making=iyvxux;weighed=1b79san,qhhciq;#=1q6zpyd",
+  "touches": "0=1;0:qnuvs=1;0:0wlaq=1;0:68mby=0.29;0:czyni=1;1=1;1:qnuvs=1;1:0wlaq=1;1:68mby=1;1:czyni=1;2=1;2:qnuvs=1;2:0wlaq=1;2:68mby=1;2:czyni=1;3=1;3:68mby=1",
+  "strength": "formed=",
+  "answer": "source=d14wkenx2166136261;axis=z;solid=4166886264;strength=4125308342;up=[0,0,1];asked=481285165;seconds=15"
+ },
+ "partBox": [
+  [-25,-25,0],
+  [24.99,25,56]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": 0,
+ "temperature": "60 °C",
+ "clamps": [
+  {
+   "name": "Screw 1",
+   "faces": [
+    "pilot hole [-1,0,0] from [19.27,-1.05,26.45] to [21.8,1.05,28.55] 0t7z-lpm3-311-@t5vt"
+   ]
+  },
+  {
+   "name": "Screw 2",
+   "faces": [
+    "more_pilots hole [0.5,-0.87,0] from [-11.79,16.17,26.45] to [-8.73,19.38,28.55] 0t7z-lpm3-167-@e4c0"
+   ]
+  },
+  {
+   "name": "Screw 3",
+   "faces": [
+    "more_pilots hole [0.5,0.87,0] from [-11.79,-19.38,26.45] to [-8.73,-16.17,28.55] 0t7z-lpm3-167-@zf7h"
+   ]
+  }
+ ],
+ "forces": [
+  {
+   "name": "Holder",
+   "faces": [
+    "well flat [0,0,1] from [-19.29,-19.29,21] to [19.29,19.29,21] 0t7z-lpm3-35-@3ccd"
+   ],
+   "force": [0,0,"-60 N"]
+  }
+ ]
+}

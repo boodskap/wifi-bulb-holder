@@ -2,32 +2,25 @@ partdown 3
 part "Cradle" {
   material "PC"
   color "#5fa8a0"
-  made by print(walls: 3, infill: 20)
-  or made by print(walls: 3, infill: 20), material "ABS"
-  param tube_bore = 35.4 mm in 32..38 mm "Inside of the bought conduit"
-  param module_w = 29 mm in 27..31 mm "Module width"
-  param module_t = 16 mm in 14..18 mm "Module thickness"
-  param module_h = 34 mm in 30..40 mm "Module length"
-  let r = tube_bore / 2 - 0.3 mm
-  // Round block that slides into the conduit
-  sketch block_plan on xy { outline = circle(r: r) }
-  block = extrude(block_plan, module_h)
-  // Pocket for the relay module, open at the top
-  sketch pocket_plan on block.top { pocket = rect(module_w + 0.6 mm, module_t + 0.6 mm) }
-  pocket = cut(pocket_plan, depth: module_h - 3 mm)
-  // The module's screw terminals look down through this opening
-  sketch window_plan on xy { window = rect(module_w - 5 mm, module_t + 0.6 mm) }
-  window = cut(window_plan)
-  // Channel past the module for the two wires from the cap
-  sketch channel_plan on xy { channel = rect(16 mm, 20 mm, center: [0, 17 mm]) }
-  channel = cut(channel_plan)
-  // Less plastic and more air behind the module
-  sketch air_plan on xy(module_h) { air = rect(16 mm, 20 mm, center: [0, -17 mm]) }
-  air = cut(air_plan, depth: module_h - 3 mm)
-  // Two feet that stand on the holder and leave room for the wires
-  sketch feet_plan on xy { feet = circle(r: r) & (rect(4 mm, 12 mm, center: [r - 2 mm, 0]) + rect(4 mm, 12 mm, center: [2 mm - r, 0])) }
-  feet = extrude(feet_plan, 11 mm, down: true)
-  frame foot = place(origin: [0, 0, -11 mm], z: [0, 0, 1])
-  frame module_seat = place(origin: [0, 0, 3 mm], z: [0, 0, 1])
-  frame print_bed = place(block.top, at: [0, 15.5 mm])
+  made by print(walls: 4, infill: 60)
+  or made by print(walls: 4, infill: 60), material "ABS"
+  param slot = 1.9 mm in 1.7..2.2 mm "Slot for the 1.6 mm board"
+  let r = 21.3 mm
+  // Ring that stands on the cup's sleeve. The wires pass through its middle
+  sketch ring_plan on xy { ring = circle(r: r) - circle(r: 17 mm) }
+  ring = extrude(ring_plan, 3 mm)
+  // Two posts that grip the board's edges. The left one is short: the antenna is above it
+  sketch right_plan on xy { post = circle(r: r) & rect(5 mm, 9 mm, center: [19 mm, 2.3 mm]) }
+  right_post = extrude(right_plan, 46.8 mm)
+  sketch left_plan on xy { post = circle(r: r) & rect(5 mm, 9 mm, center: [-19 mm, 2.3 mm]) }
+  left_post = extrude(left_plan, 22.3 mm)
+  // The board slides in from above and stands on the slot's floor
+  sketch slot_plan on right_post.end { groove_shape = rect(38.4 mm, slot, center: [0, 2.3 mm]) }
+  groove = cut(slot_plan, depth: 42.8 mm)
+  // Room for the solder joints beside the slot
+  sketch joints_plan on right_post.end { room = rect(35.8 mm, 20 mm) }
+  joints = cut(joints_plan, depth: 42.8 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame board_seat = place(origin: [0, 2.3 mm, 4 mm], z: [0, 0, 1])
+  frame print_bed = place(ring.start, at: [0, 19 mm])
 }

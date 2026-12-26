@@ -1,0 +1,51 @@
+partdown 3
+part "Body" {
+  material "PC"
+  color "#f1eee7"
+  made by print(walls: 8, infill: 100)
+  or made by print(walls: 8, infill: 100), material "ABS"
+  param tube_d = 40 mm in 36..42 mm "Outside of the bought conduit"
+  param cap_bore = 21 mm in 20..22 mm "Neck that goes into the lamp cap"
+  param height = 116 mm in 108..150 mm "Height up to the cap"
+  let r_out = 25 mm
+  let r_in = tube_d / 2 + 2 mm
+  let shoulder = height - 19 mm
+  // Plain cylinder that closes in one soft curve to the lamp cap
+  sketch outer on xz {
+    half = path([0, 24 mm], line([r_out, 24 mm]), line([r_out, shoulder]), arc([13.2 mm, height], radius: 22 mm, way: ccw), line([0, height]))
+  }
+  shell_body = revolve(outer, axis: y)
+  // Neck on which the metal lamp cap is crimped
+  sketch neck_plan on shell_body.top { neck = circle(d: cap_bore) }
+  neck = extrude(neck_plan, 17 mm)
+  // The cap's flared foot has room for this rounding, which spares the neck's root
+  neck_root = fillet(edges(neck.sides, shell_body.top, concave), 2 mm)
+  // Room for the conduit tube, and a 45 degree ceiling that prints without support
+  sketch room_plan on xz {
+    half = polygon([[0, 24 mm], [r_in, 24 mm], [r_in, shoulder + 2 mm], [4 mm, shoulder + 17 mm], [0, shoulder + 17 mm]])
+  }
+  room = cut(room_plan, axis: y)
+  // Way for the two wires, sleeved, up to the lamp cap
+  sketch wire_plan on neck.end { way = circle(d: 7 mm) }
+  wire_way = cut(wire_plan, depth: 25 mm)
+  // Dents in the cap's shell bite into this groove
+  sketch crimp_plan on xz { ring = rect(4 mm, 3 mm, center: [cap_bore / 2 + 1 mm, height + 9 mm]) }
+  crimp_groove = cut(crimp_plan, axis: y)
+  // Shallow flutes give grip and fade out by themselves on the shoulder
+  sketch flute_plan on xy(height) { flutes = spin(circle(d: 3.2 mm, center: [26 mm, 0]), count: 40) }
+  flutes = cut(flute_plan, depth: height - 31 mm)
+  // Step for the blue ring, which hides the three screws
+  sketch step_plan on xz { step = rect(4 mm, 8 mm, center: [23.8 mm + 2 mm, 27 mm]) }
+  ring_step = cut(step_plan, axis: y)
+  // Ribs that keep the conduit in the middle
+  sketch rib_plan on xy(60 mm) { ribs = spin(rect(2.6 mm, 3 mm, center: [r_in - 0.3 mm, 0]), count: 4) }
+  ribs = extrude(rib_plan, shoulder - 58 mm)
+  // Three M2.5 x 4 countersunk screws into the cup
+  frame screw_side = place(origin: [23.8 mm, 0, 27.5 mm], z: [1, 0, 0])
+  screw = hole(screw_side, at: [0, 0], d: 2.8 mm, countersink_d: 5 mm, depth: 4 mm)
+  more_screws = spin(screw, count: 3, about: z)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame screw_seats = spin(place(origin: [23.7 mm, 0, 27.5 mm], z: [1, 0, 0]), count: 3, about: z)
+  frame cap_seat = place(origin: [0, 0, height], z: [0, 0, 1])
+  frame print_bed = place(origin: [0, 0, 24 mm], z: [0, 0, -1])
+}

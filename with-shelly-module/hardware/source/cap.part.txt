@@ -1,0 +1,20 @@
+partdown 3
+part "B22 lamp cap" {
+  material "Aluminum" (density: 2700 kg/m3)
+  color "#c9ccd0"
+  bought
+  mass 6 g
+  // rough: the usual cap of LED lamps, 22 mm across and 25 mm high with a 26 mm foot
+  sketch half on xz {
+    outline = polygon([[12.7 mm, 0], [13 mm, 0], [13 mm, 0.6 mm], [11 mm, 3 mm], [11 mm, 23 mm], [9 mm, 25 mm], [0, 25 mm], [0, 19 mm], [10.55 mm, 19 mm], [10.55 mm, 2.8 mm]])
+  }
+  shell = revolve(half, axis: y)
+  // Two pins that hang in the house's holder
+  sketch right_pin on yz(10.7 mm) { pin = circle(d: 2 mm, center: [0, 18 mm]) }
+  pin_right = extrude(right_pin, 2.7 mm)
+  sketch left_pin on yz(-13.4 mm) { pin = circle(d: 2 mm, center: [0, 18 mm]) }
+  pin_left = extrude(left_pin, 2.7 mm)
+  sketch contact_plan on shell.top { contacts = repeat(circle(d: 5 mm), at: [[0, -5.5 mm], [0, 5.5 mm]]) }
+  contacts = extrude(contact_plan, 1 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

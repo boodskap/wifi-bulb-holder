@@ -1,0 +1,16 @@
+partdown 3
+part "B22 bulb holder" {
+  material "PBT" (density: 1400 kg/m3)
+  color "#e9e6dc"
+  bought
+  mass 30 g
+  // rough: a usual plastic pendant holder. Shapes and sizes differ by maker
+  sketch half on xz {
+    outline = polygon([[0, 34 mm], [6 mm, 34 mm], [12 mm, 32 mm], [19 mm, 25 mm], [19 mm, 0], [14 mm, 0], [14 mm, -20.5 mm], [11.4 mm, -20.5 mm], [11.4 mm, -3 mm], [0, -3 mm]])
+  }
+  shell = revolve(half, axis: y)
+  // The two sprung contacts
+  sketch pins_plan on shell.near([0, 0, -3 mm]) { pins = repeat(circle(d: 4 mm), at: [[-6 mm, 0], [6 mm, 0]]) }
+  pins = extrude(pins_plan, 3 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

@@ -1,0 +1,10 @@
+partdown 3
+part "Insulating film" {
+  material "PC"
+  color "#d9e4ea"
+  bought
+  // Flame-retardant polycarbonate or polypropylene film, 0.5 mm, rolled up with an overlap
+  sketch plan on xy { outline = circle(r: 22.4 mm) - circle(r: 21.9 mm) }
+  film = extrude(plan, 46 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

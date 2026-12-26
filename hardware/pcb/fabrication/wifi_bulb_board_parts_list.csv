@@ -1,0 +1,15 @@
+Comment,Designator,Footprint,Manufacturer part or type,Description,Qty,LCSC part (choose and check),Fitted by
+22uF,"C1,C2",C_0805_2012Metric,22uF X5R 10 V 0805,"Ceramic capacitor 22uF, X5R 10 V, 0805",2,,board maker or by hand
+100nF,"C3,C5",C_0805_2012Metric,100nF X7R 16 V 0805,"Ceramic capacitor 100nF, X7R 16 V, 0805",2,,board maker or by hand
+1uF,C4,C_0805_2012Metric,1uF X7R 16 V 0805,"Ceramic capacitor 1uF, X7R 16 V, 0805",1,,board maker or by hand
+1N4148W,D1,D_SOD-123,1N4148W,"Diode, SOD-123, takes the coil's kick",1,,board maker or by hand
+T2A 250V,F1,Fuse_Littelfuse_395Series,SR-5H-2A-AP,"Fuse, slow, 2 A, breaks 100 A at 250 V AC, 5.08 mm",1,,by hand
+G5NB-1A-E DC5,K1,Relay_SPST_Omron_G5NB,Omron G5NB-1A-E DC5 or Hongfa HF46F-G/5-HS1,"Relay 5 V coil, 5 A 250 V AC",1,,by hand
+SS8050,Q1,SOT-23,SS8050,"NPN transistor, SOT-23, pins 1 B, 2 E, 3 C",1,,board maker or by hand
+10k,"R1-R3,R5,R6",R_0805_2012Metric,10k 1% 0805,"Resistor 10k, 0805",5,,board maker or by hand
+1k,R4,R_0805_2012Metric,1k 1% 0805,"Resistor 1k, 0805",1,,board maker or by hand
+07D471K,RV1,RV_Disc_D7mm_W4mm_P5mm,07D471K,"Varistor 300 V AC, 7 mm disc",1,,by hand
+10k NTC,TH1,R_0603_1608Metric,10k 1% B3950 0603,"Heat sensor 10 k, B 3950, 0603",1,,board maker or by hand
+ESP32-C3-WROOM-02,U1,ESP32-C3-WROOM-02,ESP32-C3-WROOM-02-H4 (105 C) or -N4,"Wi-Fi module with antenna, 4 MB",1,,board maker or by hand
+AP2112K-3.3,U2,SOT-23-5,AP2112K-3.3TRG1 (or ME6211C33M5G),"3.3 V regulator, SOT-23-5",1,,board maker or by hand
+HLK-PM01,U3,Converter_ACDC_Hi-Link_HLK-PMxx,HLK-PM01,"Sealed 5 V 3 W mains supply, isolated 3 kV",1,,by hand

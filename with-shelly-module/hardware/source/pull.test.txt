@@ -1,0 +1,46 @@
+{
+ "title": "Pull on the lamp",
+ "format": "5.159",
+ "target": 3,
+ "body": "body",
+ "inputs": [
+  "body.height"
+ ],
+ "partMaterial": "PC",
+ "madeFor": {
+  "loads": "source=d14wkenx2166136261;axis=z;parts=0e734,1,1 0wlaq,1,1 68mby,1,1 czyni,3,3 fqvky,1,1 fuf7y,1,1 g62v0,1,0 jui1l,1,1 xcl3s,1,1;0e734:contact=-25,25,-14.5,14.5 -25,25,-8,8 24,133,69.4,103.4;0wlaq:contact=-25,25,-25,25 -25,25,-25,25 24,133,24.1,30.8;68mby:contact=-25,25,-19,19 -25,25,-19,19 24,133,24,55;czyni:contact=-25,25,-13.9,-13.9,19.7,-7.8,-7.8,23.7 -25,25,-21.7,-2.3,15.9,-15.9,2.3,21.7 24,133,25.2,25.2,25.2,29.8,29.8,29.8;fqvky:contact=-25,25,-13.4,13.4 -25,25,-13,13 24,133,116,133;fuf7y:contact=-25,25,-25,25 -25,25,-25,25 24,133,24,56;jui1l:contact=-25,25,-17.4,17.4 -25,25,-17.4,15.5 24,133,55.4,100.4;xcl3s:contact=-25,25,-20,20 -25,25,-20,20 24,133,56.4,98.4;fqvky:material=Aluminum;body.height @ body.height:mm1:116 @ body.height=116;fuf7y:layout=2800,0,0,0,28,49.9,49.9,109;0wlaq:layout=2500,0,0,0,27.4,49.9,49.9,109;68mby:layout=2070,0,0,0,27.8,49.9,49.9,109;#=1j9jkqv",
+  "touches": "0=1;0:fqvky=1;1=1;1:fuf7y=1;1:0wlaq=1;1:68mby=0.36",
+  "strength": "formed=",
+  "answer": "source=d14wkenx2166136261;axis=z;solid=3350198775;strength=3069334632;up=[0,0,1];asked=1381025858;seconds=21",
+  "edges": "1vebwqi=z 118.5~133 118~133 near max0:126.5 min0:123.5|crimp_groove convex [0,0,-1] from [-9.5,-9.5,123.5] to [9.5,9.5,126.5] 0t7z-lpm3-50-@t6d3"
+ },
+ "partBox": [
+  [-24.97,-24.97,24],
+  [24.97,24.97,133]
+ ],
+ "partUp": [0,0,1],
+ "down": [0,0,-1],
+ "loadDuration": 0,
+ "temperature": "60 °C",
+ "clamps": [
+  {
+   "name": "Lamp cap",
+   "faces": [
+    "neck convex [0,0,1] from [-10.5,-10.5,118] to [10.5,10.5,123.5] 0t7z-m3x4-82-edda-@ow6f",
+    "neck convex [0,0,1] from [-10.5,-10.5,126.5] to [10.5,10.5,133] 0t7z-bt4j-97-oe1j-@ow6f"
+   ],
+   "between": {
+    "z": ["118.5 mm","133 mm"]
+   }
+  }
+ ],
+ "forces": [
+  {
+   "name": "Pull",
+   "faces": [
+    "shell_body flat [0,0,-1] from [-23.79,-23.79,24] to [23.79,23.79,24] 0t7z-lpm3-11-@plue"
+   ],
+   "force": [0,0,"-60 N"]
+  }
+ ]
+}

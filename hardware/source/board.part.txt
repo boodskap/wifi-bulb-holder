@@ -1,0 +1,15 @@
+partdown 3
+part "Our circuit board" {
+  material "FR4"
+  color "#2c5a3c"
+  bought
+  mass 7 g
+  // rough: sizes from the makers' drawings, seen from the board's lower edge
+  sketch low_plan on xy(0 mm) { outline = rect(38 mm, 1.6 mm, center: [0 mm, 0 mm]) }
+  low = extrude(low_plan, 20 mm)
+  sketch middle_plan on xy(20 mm) { outline = rect(33.6 mm, 1.6 mm, center: [2.2 mm, 0 mm]) }
+  middle = extrude(middle_plan, 19.8 mm)
+  sketch high_plan on xy(39.8 mm) { outline = rect(38 mm, 1.6 mm, center: [0 mm, 0 mm]) }
+  high = extrude(high_plan, 6.8 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

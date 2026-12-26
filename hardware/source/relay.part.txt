@@ -1,0 +1,11 @@
+partdown 3
+part "Relay" {
+  material "PBT"
+  color "#e8e8e4"
+  bought
+  mass 5 g
+  // rough: sizes from the makers' drawings, seen from the board's lower edge
+  sketch box_plan on xy(9.85 mm) { outline = rect(7.4 mm, 15.3 mm, center: [10.3 mm, -8.45 mm]) }
+  box = extrude(box_plan, 20.65 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

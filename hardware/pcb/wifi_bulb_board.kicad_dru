@@ -1,0 +1,6 @@
+(version 1)
+(rule "mains to low voltage, over the surface" (constraint creepage (min 6.4mm)) (condition "A.hasNetclass('Mains') && !B.hasNetclass('Mains')"))
+(rule "mains to low voltage, through the air" (constraint clearance (min 6.4mm)) (condition "A.hasNetclass('Mains') && !B.hasNetclass('Mains')"))
+(rule "mains to mains" (constraint clearance (min 2.5mm)) (condition "A.hasNetclass('Mains') && B.hasNetclass('Mains') && A.NetName != B.NetName"))
+(rule "mains to mains, over the surface" (constraint creepage (min 2.5mm)) (condition "A.hasNetclass('Mains') && B.hasNetclass('Mains') && A.NetName != B.NetName"))
+(rule "mains to the edge" (constraint edge_clearance (min 1.0mm)) (condition "A.hasNetclass('Mains')"))

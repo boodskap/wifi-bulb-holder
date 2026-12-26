@@ -1,0 +1,11 @@
+partdown 3
+part "5 V supply" {
+  material "ABS"
+  color "#2b2d31"
+  bought
+  mass 22 g
+  // rough: sizes from the makers' drawings, seen from the board's lower edge
+  sketch box_plan on xy(10.1 mm) { outline = rect(20.4 mm, 15 mm, center: [-5.3 mm, -8.3 mm]) }
+  box = extrude(box_plan, 34.6 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

@@ -12,11 +12,11 @@ A snug cardboard box with a custom thermocol (EPS) insert, cut from flat sheets.
 
 | | |
 |---|---|
-| Inside | 195 x 100 x 100 mm |
-| Outside, about | 201 x 106 x 112 mm |
+| Inside | 200 x 100 x 100 mm |
+| Outside, about | 206 x 106 x 112 mm |
 | Type | Regular slotted box, FEFCO 0201, closed with tape |
 | Cardboard | 3-ply (B flute, about 3 mm) |
-| Weight when packed, estimated | 0.2 kg. By volume (÷ 5000) a courier may count 0.5 kg |
+| Weight when packed, estimated | 0.3 kg. By volume (÷ 5000) a courier may count 0.5 kg |
 
 [`box.dxf`](box.dxf) is the flat box for the box maker. Red is cut and blue is creased. Allowances for the creases differ between machines, so let the maker check the inside size.
 
@@ -28,7 +28,7 @@ A snug cardboard box with a custom thermocol (EPS) insert, cut from flat sheets.
 | 2. Pocket sheet | 50 mm | [`2_pocket_sheet_50mm.dxf`](foam/2_pocket_sheet_50mm.dxf) |
 | 3. Top sheet | 25 mm | [`3_top_sheet_25mm.dxf`](foam/3_top_sheet_25mm.dxf) |
 
-All sheets are 195 x 100 mm, density 15 kg/m³. Sheet 1 goes in first. Each sheet is cut straight through, with a hot wire, a CNC cutter or a sharp knife. If a thickness is not sold, glue thinner sheets together with a glue made for EPS. Other glues dissolve it.
+All sheets are 200 x 100 mm, density 15 kg/m³. Sheet 1 goes in first. Each sheet is cut straight through, with a hot wire, a CNC cutter or a sharp knife. If a thickness is not sold, glue thinner sheets together with a glue made for EPS. Other glues dissolve it.
 
 [`templates_full_size.pdf`](templates_full_size.pdf) has the box, what is printed on it, and every sheet at full size. Print it at 100 % and check the 100 mm line first. [`foam/stl`](foam/stl) has the sheets as 3D models.
 
@@ -59,7 +59,7 @@ The lamp is not in this package.
 
 ## How well it protects
 
-The Wi-Fi bulb holder sits 25 mm or more from the cardboard on every side. In a fall from 76 cm, the usual test height for parcels under 10 kg, the Wi-Fi bulb holder would feel about 80 to 120 g, by our calculation.
+The Wi-Fi bulb holder sits 25 mm or more from the cardboard on every side. In a fall from 76 cm, the usual test height for parcels under 10 kg, the Wi-Fi bulb holder would feel about 80 to 130 g, by our calculation.
 
 The calculation is for the first part in the table above alone, with foam that crushes at 100 kPa. It has not been tested. [How it was worked out](https://github.com/boodskap/lora-receiver/blob/main/packaging/COMMON.md#how-well-it-protects)
 

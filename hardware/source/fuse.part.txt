@@ -1,0 +1,11 @@
+partdown 3
+part "Fuse" {
+  material "PBT"
+  color "#3a3a3a"
+  bought
+  mass 1 g
+  // rough: sizes from the makers' drawings, seen from the board's lower edge
+  sketch box_plan on xy(3.25 mm) { outline = rect(8.5 mm, 7.9 mm, center: [1.34 mm, -4.75 mm]) }
+  box = extrude(box_plan, 4.3 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

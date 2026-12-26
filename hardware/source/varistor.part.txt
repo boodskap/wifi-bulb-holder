@@ -1,0 +1,11 @@
+partdown 3
+part "Varistor" {
+  material "Epoxy"
+  color "#2f6fde"
+  bought
+  mass 1 g
+  // rough: sizes from the makers' drawings, seen from the board's lower edge
+  sketch disc_plan on xy(3.25 mm) { outline = rect(7.2 mm, 10 mm, center: [-8.9 mm, -5.8 mm]) }
+  disc = extrude(disc_plan, 4 mm)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}
