@@ -1,0 +1,13 @@
+partdown 3
+part "Conduit sleeve" {
+  material "PVC" (density: 1400 kg/m3)
+  color "#d9d6cd"
+  bought
+  param tube_d = 40 mm in 36..42 mm "Outside"
+  param tube_bore = 35.4 mm in 32..38 mm "Inside"
+  param length = 42 mm in 40..60 mm "Cut to this length"
+  // Rigid electrical conduit, sawn to length
+  sketch plan on xy { outline = circle(d: tube_d) - circle(d: tube_bore) }
+  tube = extrude(plan, length)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

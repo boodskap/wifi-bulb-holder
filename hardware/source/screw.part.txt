@@ -1,0 +1,11 @@
+partdown 3
+part "Screw" {
+  material "Nylon 66"
+  color "#ece9e0"
+  bought
+  designation "ISO 7046 M2.5 x 4, nylon"
+  // Countersunk, 4 mm over everything. Nylon, so that no metal comes through the shell
+  sketch half on xz { outline = polygon([[0, 0], [2.35 mm, 0], [1.05 mm, -1.4 mm], [1.05 mm, -4 mm], [0, -4 mm]]) }
+  screw = revolve(half, axis: y)
+  frame head = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

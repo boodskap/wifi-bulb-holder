@@ -1,0 +1,12 @@
+partdown 3
+part "Blue ring" {
+  material "TPU" (density: 1210 kg/m3)
+  color "#2f6fde"
+  made by print(walls: 3, infill: 100)
+  // Stretched over the body into its step. It hides the screws
+  sketch plan on xy(24.1 mm) { outline = circle(r: 25 mm) - circle(r: 23.8 mm) }
+  band = extrude(plan, 6.7 mm)
+  soft = chamfer(edges(band.end + band.start, band.side(outline)), 0.3 mm)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame print_bed = place(origin: [0, 0, 24.1 mm], z: [0, 0, -1])
+}

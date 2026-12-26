@@ -1,0 +1,28 @@
+partdown 3
+assembly "Wi-Fi bulb holder switch" {
+  use cup = part("cup.part")
+  use body = part("body.part")
+  use ring = part("ring.part")
+  use holder = part("holder.part")
+  use shade_ring = part("shade_ring.part")
+  use cradle = part("cradle.part")
+  use module = part("module.part")
+  use conduit = part("conduit.part")
+  use cap = part("cap.part")
+  use screws = part("screw.part", copies: 3)
+  joint body_on = fixed(cup.home, body.home, same_way: true)
+  joint ring_on = fixed(cup.home, ring.home, same_way: true)
+  joint holder_in = fixed(cup.holder_seat, holder.seat, same_way: true)
+  frame under_plate = place(origin: [0, 0, 18 mm], z: [0, 0, 1])
+  joint shade_ring_on = fixed(under_plate, shade_ring.seat, same_way: true)
+  // The conduit stands on the cup's sleeve
+  frame tube_at = place(origin: [0, 0, 56.4 mm], z: [0, 0, 1])
+  joint conduit_in = fixed(tube_at, conduit.foot, same_way: true)
+  frame cradle_at = place(origin: [0, 0, 55.4 mm], z: [0, 0, 1])
+  joint cradle_in = fixed(cradle_at, cradle.foot, same_way: true)
+  joint module_in = fixed(cradle.module_seat, module.foot, same_way: true)
+  joint cap_on = fixed(body.cap_seat, cap.seat, same_way: true)
+  joint screws_in = fixed(body.screw_seats, screws.head, same_way: true)
+  fit screw_fit = threaded(screws, cup)
+  check no_collisions()
+}

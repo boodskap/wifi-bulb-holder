@@ -1,0 +1,10 @@
+partdown 3
+part "Shade ring" {
+  material "PBT" (density: 1400 kg/m3)
+  color "#e9e6dc"
+  bought
+  // rough: comes with the holder and screws onto its skirt
+  sketch plan on xy { outline = circle(r: 20 mm) - circle(r: 14.1 mm) }
+  ring = extrude(plan, 6 mm, down: true)
+  frame seat = place(origin: [0, 0, 0], z: [0, 0, 1])
+}

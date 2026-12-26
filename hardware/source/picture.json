@@ -1,0 +1,859 @@
+{
+ "model": "model.json",
+ "out": "docs/images",
+ "hide": [],
+ "looks": {
+  "body": "white",
+  "cup": "white",
+  "ring": "#2f6fde",
+  "cradle": "teal",
+  "module": "black",
+  "conduit": "pvc",
+  "cap": "steel",
+  "holder": "cream",
+  "shade_ring": "cream",
+  "screws": "cream"
+ },
+ "cutaway": {
+  "cut": [
+   "body",
+   "cup",
+   "ring",
+   "conduit",
+   "cradle",
+   "shade_ring",
+   "house_holder"
+  ],
+  "plane": {
+   "axis": "y",
+   "at": 0,
+   "remove": "-"
+  },
+  "view": [
+   0.25,
+   -1,
+   0.12
+  ],
+  "scene": [
+   {
+    "name": "house_holder",
+    "cylinder": [
+     18,
+     30
+    ],
+    "at": [
+     0,
+     0,
+     134
+    ],
+    "look": "dark",
+    "holes": [
+     {
+      "at": [
+       0,
+       0,
+       120
+      ],
+      "radius": 13.6
+     }
+    ]
+   },
+   {
+    "name": "holder_top",
+    "cylinder": [
+     18,
+     10
+    ],
+    "at": [
+     0,
+     0,
+     154
+    ],
+    "look": "dark"
+   },
+   {
+    "name": "holder_dome0",
+    "cylinder": [
+     17,
+     1.6
+    ],
+    "at": [
+     0,
+     0,
+     159.8
+    ],
+    "look": "dark"
+   },
+   {
+    "name": "holder_dome1",
+    "cylinder": [
+     15,
+     1.6
+    ],
+    "at": [
+     0,
+     0,
+     161.4
+    ],
+    "look": "dark"
+   },
+   {
+    "name": "holder_dome2",
+    "cylinder": [
+     12,
+     1.6
+    ],
+    "at": [
+     0,
+     0,
+     163.0
+    ],
+    "look": "dark"
+   },
+   {
+    "name": "holder_dome3",
+    "cylinder": [
+     8,
+     1.6
+    ],
+    "at": [
+     0,
+     0,
+     164.60000000000002
+    ],
+    "look": "dark"
+   },
+   {
+    "name": "cord",
+    "cylinder": [
+     3,
+     30
+    ],
+    "at": [
+     0,
+     0,
+     180
+    ],
+    "look": "grey"
+   },
+   {
+    "name": "lamp_cap",
+    "cylinder": [
+     11,
+     20
+    ],
+    "at": [
+     0,
+     0,
+     6
+    ],
+    "look": "steel"
+   },
+   {
+    "name": "lamp_body",
+    "cylinder": [
+     19,
+     24
+    ],
+    "at": [
+     0,
+     0,
+     -16
+    ],
+    "look": "white"
+   },
+   {
+    "name": "lamp_dome0",
+    "cylinder": [
+     5.42,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -74.489
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome1",
+    "cylinder": [
+     9.3,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -73.467
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome2",
+    "cylinder": [
+     11.9,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -72.446
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome3",
+    "cylinder": [
+     13.95,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -71.424
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome4",
+    "cylinder": [
+     15.67,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -70.402
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome5",
+    "cylinder": [
+     17.16,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -69.38
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome6",
+    "cylinder": [
+     18.47,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -68.359
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome7",
+    "cylinder": [
+     19.64,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -67.337
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome8",
+    "cylinder": [
+     20.7,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -66.315
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome9",
+    "cylinder": [
+     21.65,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -65.293
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome10",
+    "cylinder": [
+     22.52,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -64.272
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome11",
+    "cylinder": [
+     23.31,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -63.25
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome12",
+    "cylinder": [
+     24.03,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -62.228
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome13",
+    "cylinder": [
+     24.69,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -61.207
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome14",
+    "cylinder": [
+     25.29,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -60.185
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome15",
+    "cylinder": [
+     25.84,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -59.163
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome16",
+    "cylinder": [
+     26.34,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -58.141
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome17",
+    "cylinder": [
+     26.78,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -57.12
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome18",
+    "cylinder": [
+     27.19,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -56.098
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome19",
+    "cylinder": [
+     27.54,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -55.076
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome20",
+    "cylinder": [
+     27.86,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -54.054
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome21",
+    "cylinder": [
+     28.13,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -53.033
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome22",
+    "cylinder": [
+     28.37,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -52.011
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome23",
+    "cylinder": [
+     28.57,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -50.989
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome24",
+    "cylinder": [
+     28.73,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -49.967
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome25",
+    "cylinder": [
+     28.85,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -48.946
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome26",
+    "cylinder": [
+     28.94,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -47.924
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome27",
+    "cylinder": [
+     28.99,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -46.902
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome28",
+    "cylinder": [
+     29.0,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -45.88
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome29",
+    "cylinder": [
+     28.98,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -44.859
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome30",
+    "cylinder": [
+     28.92,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -43.837
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome31",
+    "cylinder": [
+     28.82,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -42.815
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome32",
+    "cylinder": [
+     28.69,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -41.793
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome33",
+    "cylinder": [
+     28.52,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -40.772
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome34",
+    "cylinder": [
+     28.32,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -39.75
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome35",
+    "cylinder": [
+     28.07,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -38.728
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome36",
+    "cylinder": [
+     27.79,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -37.707
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome37",
+    "cylinder": [
+     27.46,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -36.685
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome38",
+    "cylinder": [
+     27.1,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -35.663
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome39",
+    "cylinder": [
+     26.68,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -34.641
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome40",
+    "cylinder": [
+     26.22,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -33.62
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome41",
+    "cylinder": [
+     25.72,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -32.598
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome42",
+    "cylinder": [
+     25.16,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -31.576
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome43",
+    "cylinder": [
+     24.54,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -30.554
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome44",
+    "cylinder": [
+     23.87,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -29.533
+    ],
+    "look": "#fff3c4"
+   },
+   {
+    "name": "lamp_dome45",
+    "cylinder": [
+     23.13,
+     1.0417391304347827
+    ],
+    "at": [
+     0,
+     0,
+     -28.511
+    ],
+    "look": "#fff3c4"
+   }
+  ],
+  "labels": {
+   "house_holder": [
+    "Your bulb holder",
+    "the switch plugs in here"
+   ],
+   "cap": [
+    "Bulb cap",
+    "crimped on the neck"
+   ],
+   "module": [
+    "Wi-Fi switch module",
+    "bought, closed"
+   ],
+   "cradle": [
+    "Cradle",
+    "keeps the module in place"
+   ],
+   "conduit": [
+    "Conduit sleeve",
+    "a second insulating wall"
+   ],
+   "body": [
+    "Body",
+    "printed, flame-retardant"
+   ],
+   "ring": [
+    "Blue ring",
+    "hides the screws"
+   ],
+   "holder": [
+    "Bulb holder",
+    "bought, B22, rated 2 A"
+   ],
+   "lamp_body": [
+    "LED lamp",
+    "goes in as usual"
+   ]
+  }
+ },
+ "exploded": {
+  "rows": [
+   "cap",
+   "body",
+   "conduit",
+   "module",
+   "cradle",
+   "ring",
+   "screws",
+   "holder",
+   "cup",
+   "shade_ring"
+  ],
+  "labels": {
+   "cap": [
+    "B22 bulb cap",
+    "bought"
+   ],
+   "body": [
+    "Body",
+    "printed"
+   ],
+   "conduit": [
+    "Conduit sleeve",
+    "PVC, 40 mm, 42 mm long"
+   ],
+   "module": [
+    "Shelly 1PM Mini Gen3",
+    "bought"
+   ],
+   "cradle": [
+    "Cradle",
+    "printed"
+   ],
+   "ring": [
+    "Ring",
+    "printed in TPU"
+   ],
+   "screws": [
+    "Three screws",
+    "nylon, M2.5 x 4"
+   ],
+   "holder": [
+    "B22 bulb holder",
+    "bought, 2 A"
+   ],
+   "cup": [
+    "Cup",
+    "printed"
+   ],
+   "shade_ring": [
+    "Shade ring",
+    "comes with the holder"
+   ]
+  }
+ }
+}

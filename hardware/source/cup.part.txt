@@ -1,0 +1,37 @@
+partdown 3
+part "Cup" {
+  material "PC"
+  color "#f1eee7"
+  made by print(walls: 5, infill: 60, supports: true)
+  or made by print(walls: 5, infill: 60, supports: true), material "ABS"
+  param holder_d = 38 mm in 34..40 mm "Widest part of the bought holder"
+  param skirt_d = 28.6 mm in 26..32 mm "Threaded skirt of the holder"
+  param shade_ring_d = 40 mm in 36..42 mm "Shade ring of the holder"
+  param plate = 3 mm in 2.5..5 mm "Plate that the holder is clamped to"
+  // Outside, level with the body
+  sketch outer_plan on xy { outline = circle(r: 25 mm) }
+  outer = extrude(outer_plan, 24 mm)
+  // Sleeve that goes up into the body and takes the screws
+  sketch sleeve_plan on outer.top { outline = circle(r: 21.8 mm) }
+  sleeve = extrude(sleeve_plan, 32 mm)
+  lead_in = chamfer(edges(sleeve.end, sleeve.sides), 0.6 mm)
+  // The holder's body drops in from above
+  sketch well_plan on sleeve.end { outline = circle(d: holder_d + 0.6 mm) }
+  well = cut(well_plan, depth: 38 mm - plate)
+  // Recess in which the holder's skirt and its shade ring disappear
+  sketch recess_plan on outer.bottom { outline = circle(d: shade_ring_d + 3 mm) }
+  recess = cut(recess_plan, depth: 18 mm)
+  // The skirt goes through here, and the shade ring clamps it from below
+  skirt_hole = hole(well.floor, at: [0, 0], d: skirt_d)
+  soft_rim = fillet(edges(outer.bottom, outer.sides), 1.6 mm)
+  // Pilot holes for the three screws
+  frame screw_side = place(origin: [21.8 mm, 0, 27.5 mm], z: [1, 0, 0])
+  pilot = hole(screw_side, at: [0, 0], d: 2.1 mm, depth: 4 mm)
+  more_pilots = spin(pilot, count: 3, about: z)
+  // The limit, where whoever changes the lamp reads it
+  sketch words_plan on xz { words = text("LAMP  MAX 2 A", height: 3.4 mm, font: bold, at: [0, 9.5 mm], align: center) }
+  words = cut(words_plan, depth: 0.5 mm, wrap: outer.sides)
+  frame home = place(origin: [0, 0, 0], z: [0, 0, 1])
+  frame holder_seat = place(origin: [0, 0, 18 mm + plate], z: [0, 0, 1])
+  frame print_bed = place(outer.bottom, at: [0, 0])
+}

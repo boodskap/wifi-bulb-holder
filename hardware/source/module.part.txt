@@ -1,0 +1,13 @@
+partdown 3
+part "Wi-Fi relay module" {
+  material "PC"
+  color "#2b4a8c"
+  bought
+  mass 18 g
+  // rough: outline from shop listings, 29 x 16 x 34 mm. Its terminals are only indicated
+  sketch plan on xy { outline = rect(29 mm, 16 mm, corner: 1.5 mm) }
+  box = extrude(plan, 34 mm)
+  sketch terminals_plan on box.bottom { t = repeat(rect(3.6 mm, 4.5 mm), at: row(from: [-10 mm, 2 mm], to: [10 mm, 2 mm], count: 5)) }
+  terminals = cut(terminals_plan, depth: 5 mm)
+  frame foot = place(origin: [0, 0, 0], z: [0, 0, 1])
+}
